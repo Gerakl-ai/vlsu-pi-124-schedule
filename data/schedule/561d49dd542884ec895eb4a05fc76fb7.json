@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T08:29:58.832Z",
+  "capturedAt": "2026-11-30T22:33:38.265Z",
   "group": {
     "course": "5 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46382197908"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "30.11.2026",
-      "isConsultation": false,
-      "name": "103-6, экз, Моргунова Р.В., Экспертиза и анализ финансовой отчетности",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "01.12.2026",
       "isConsultation": false,
@@ -47,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "5a2020a56d83a1ee1f10a304737e83a935244dba7b91d2cc465f11732cc41722",
+  "scheduleHash": "59d90dbb120e3bbc5a04b065a8159068530626ca27e33c4b21978b13dfcba33d",
   "schemaVersion": 3,
   "semester": 9
 }

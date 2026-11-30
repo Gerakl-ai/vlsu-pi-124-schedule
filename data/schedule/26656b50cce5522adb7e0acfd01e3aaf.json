@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T08:29:58.832Z",
+  "capturedAt": "2026-11-30T22:33:38.265Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46382197908"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
   },
   "quality": {
-    "examEntries": 9,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 9,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "30.11.2026",
-      "isConsultation": false,
-      "name": "312-6, экз, Ловкова Е.С., Документационное обеспечение профессиональной деятельности",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "30.11.2026",
-      "isConsultation": false,
-      "name": "312-6, экз, Ловкова Е.С., Документационное обеспечение профессиональной деятельности",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "30.11.2026",
-      "isConsultation": false,
-      "name": "312-6, экз, Ловкова Е.С., Документационное обеспечение профессиональной деятельности",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "01.12.2026",
       "isConsultation": false,
@@ -89,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "fbe242f588cea050c4957ace3e89cd3d3f8450cd328be7a6374e7a2b7e6d65cc",
+  "scheduleHash": "dc06daf1f2a7bc4d1cc5824c8f8630e3017ccbe6bdd1dd232e105b11401942f7",
   "schemaVersion": 3,
   "semester": 3
 }
