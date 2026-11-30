@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T00:14:31.853Z",
+  "capturedAt": "2026-11-30T08:29:58.832Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46327691430"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46382197908"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "30.11.2026",
-      "isConsultation": false,
-      "name": "103-6, экз, Грачев С.А., Инвестиционный анализ",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -47,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "de6b955216785d0ee984c49cbe0b341a3e5eed434485eb69aff18be1bc035ef1",
+  "scheduleHash": "93ca23dcea42451ea9b9284f348b5d29726c683c80587a97777052d0bdc1da31",
   "schemaVersion": 3,
   "semester": 3
 }

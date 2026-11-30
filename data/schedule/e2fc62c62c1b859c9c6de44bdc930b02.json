@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T00:14:31.853Z",
+  "capturedAt": "2026-11-30T08:29:58.832Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46327691430"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46382197908"
   },
   "quality": {
-    "examEntries": 11,
+    "examEntries": 10,
     "lessonDays": 0,
-    "scheduleEntries": 11,
+    "scheduleEntries": 10,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "30.11.2026",
-      "isConsultation": false,
-      "name": "118-2, экз, Абдуллаев Н.В., Экономика и организация производства",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
     {
       "date": "30.11.2026",
       "isConsultation": false,
@@ -103,7 +96,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "7bc8491bcc8b18fedbf836f88f7dbe3591459706e28878cf3ccaeacd207781d9",
+  "scheduleHash": "6746e906882dfe673af4a703af4e44a1675b1024819cdc9947182e849582f029",
   "schemaVersion": 3,
   "semester": 5
 }

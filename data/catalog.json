@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-11-30T00:14:31.853Z",
-  "groupCount": 964,
+  "capturedAt": "2026-11-30T08:29:58.832Z",
+  "groupCount": 967,
   "instituteCount": 14,
   "institutes": [
     {
@@ -4036,7 +4036,7 @@
       "shortName": "ИМиАТ"
     },
     {
-      "groupCount": 30,
+      "groupCount": 33,
       "groups": [
         {
           "course": "2 курс",
@@ -4083,6 +4083,14 @@
           "forms": [
             "extramural"
           ],
+          "name": "ЗАФКуд-123",
+          "nrec": "194d0232fb65e66d733c8ad2d028fa5f"
+        },
+        {
+          "course": "1 курс",
+          "forms": [
+            "extramural"
+          ],
           "name": "ЗАФКуд-126",
           "nrec": "528772b60492bcd830c8ed12ba7af01f"
         },
@@ -4103,6 +4111,14 @@
           "nrec": "5a2b7838e04ccd154d3429093141306d"
         },
         {
+          "course": "1 курс",
+          "forms": [
+            "extramural"
+          ],
+          "name": "ЗФКу-123",
+          "nrec": "253fc72ef7e2abc0a1feb6019a57c380"
+        },
+        {
           "course": "5 курс",
           "forms": [
             "extramural"
@@ -4117,6 +4133,14 @@
           ],
           "name": "ЗФСд-126",
           "nrec": "42520f0bd2748186d7feaec7edc291e9"
+        },
+        {
+          "course": "4 курс",
+          "forms": [
+            "extramural"
+          ],
+          "name": "ЗФСуд-123",
+          "nrec": "2a76d44e6e3bc57e43ec5bafe3e54415"
         },
         {
           "course": "1 курс",
@@ -7831,7 +7855,7 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46327691430"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46382197908"
   },
   "schemaVersion": 3
 }
