@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T22:33:38.265Z",
+  "capturedAt": "2026-12-01T16:04:26.425Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
   },
   "quality": {
-    "examEntries": 9,
+    "examEntries": 8,
     "lessonDays": 0,
-    "scheduleEntries": 9,
+    "scheduleEntries": 8,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": true,
-      "name": "201-6, консультация, Смирнов В.Н., Стратегический менеджмент",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -89,7 +82,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "6a255fa79777459f31ef79ac1fcc283f9981956760683ef7be2194a5bee35d8a",
+  "scheduleHash": "7b15b08d646b707e30b0d9eebb38158cbd72ef1cd6baa87d6f262223a626a39b",
   "schemaVersion": 3,
   "semester": 7
 }

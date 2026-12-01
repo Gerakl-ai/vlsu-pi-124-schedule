@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T22:33:38.265Z",
+  "capturedAt": "2026-12-01T16:04:26.425Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
   },
   "quality": {
-    "examEntries": 20,
+    "examEntries": 19,
     "lessonDays": 0,
-    "scheduleEntries": 20,
+    "scheduleEntries": 19,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": true,
-      "name": "103-УКУ, консультация, Горбатов В.И., Иностранный язык в профессиональной деятельности (англ)",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -166,7 +159,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "24be48123ce54d1f50e1d654b72b6f8a95a3be6627b75c87633bb1f719b4f41a",
+  "scheduleHash": "6521b3401b3649422a27e740556616eecea91837e324755561eca099483570a7",
   "schemaVersion": 3,
   "semester": 5
 }

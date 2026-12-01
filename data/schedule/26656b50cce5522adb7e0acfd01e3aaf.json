@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T22:33:38.265Z",
+  "capturedAt": "2026-12-01T16:04:26.425Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
   },
   "quality": {
-    "examEntries": 6,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 6,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "310-6, экз, Горбатов В.И., Иностранный язык",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "310-6, экз, Горбатов В.И., Иностранный язык",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "310-6, экз, Горбатов В.И., Иностранный язык",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -68,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "dc06daf1f2a7bc4d1cc5824c8f8630e3017ccbe6bdd1dd232e105b11401942f7",
+  "scheduleHash": "f688f39a75fa80121528b8d41e638a0f7103ccd7c115de9e94cdb459d50ee35b",
   "schemaVersion": 3,
   "semester": 3
 }

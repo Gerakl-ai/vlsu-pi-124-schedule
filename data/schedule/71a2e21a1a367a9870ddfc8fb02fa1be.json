@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T22:33:38.265Z",
+  "capturedAt": "2026-12-01T16:04:26.425Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "208-3, экз, Маркова Н.М., Философия",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "208-3, экз, Геранина Г.А., Философия",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -47,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "5228c8a4d7773e459e830e51ee8bd9b643241dd239d0bd2f71eccd29cce4088c",
+  "scheduleHash": "7247686ba4c253ace8b55e3b16352372688e3cf8ddec627e8269e97e167a0735",
   "schemaVersion": 3,
   "semester": 3
 }

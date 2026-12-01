@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-30T22:33:38.265Z",
+  "capturedAt": "2026-12-01T16:04:26.425Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,79 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46528274620"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
   },
   "quality": {
-    "examEntries": 17,
+    "examEntries": 8,
     "lessonDays": 0,
-    "scheduleEntries": 17,
+    "scheduleEntries": 8,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Гужова Л.Г., Экзамен по модулю ПМ.02",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Илларионова Е.В., Экзамен по модулю ПМ.02",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Чулкова Н.А., Экзамен по модулю ПМ.02",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Гужова Л.Г., Экзамен по модулю ПМ.02",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Илларионова Е.В., Экзамен по модулю ПМ.02",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Чулкова Н.А., Экзамен по модулю ПМ.02",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Чулкова Н.А., Экзамен по модулю ПМ.02",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Илларионова Е.В., Экзамен по модулю ПМ.02",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "312-6, Кв экз, Чулкова Н.А., Экзамен по модулю ПМ.02",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": true,
@@ -145,7 +82,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "a315eae8341405bf8673cdb19636d66f3af59842cda3627ec016cddd0be72413",
+  "scheduleHash": "503f90287e2b53bb31781f5a0aca0ff84f157a804528aab49a974d671d383bf0",
   "schemaVersion": 3,
   "semester": 5
 }
