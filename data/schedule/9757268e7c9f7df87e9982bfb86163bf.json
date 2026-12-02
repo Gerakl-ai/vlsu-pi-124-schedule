@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 11,
+    "examEntries": 10,
     "lessonDays": 0,
-    "scheduleEntries": 11,
+    "scheduleEntries": 10,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": true,
-      "name": "102-6, консультация, Косинец Т.В., Основы внутреннего контроля",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "03.12.2026",
       "isConsultation": false,
@@ -103,7 +96,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "32c49f8ac0733d7357ad5e09e53b7ee8e8c7ae610e7adb32bd9b5acc8d46f316",
+  "scheduleHash": "bbafec3f3480c883d41d3e18ce03a74faf5ab1d861fd1b05e1013fab4cd140ca",
   "schemaVersion": 3,
   "semester": 5
 }

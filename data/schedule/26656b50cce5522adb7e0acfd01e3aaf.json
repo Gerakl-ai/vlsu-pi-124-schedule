@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "104-6, зач.диф., Грачев С.А., Статистическое моделирование и прогнозирование",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "103-6, зач.диф., Грачев С.А., Статистическое моделирование и прогнозирование",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -47,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "f688f39a75fa80121528b8d41e638a0f7103ccd7c115de9e94cdb459d50ee35b",
+  "scheduleHash": "cb772edf277ab47e73aaebf3fcffa00c60fbeaa506b787116241a9fdf38a5c2b",
   "schemaVersion": 3,
   "semester": 3
 }

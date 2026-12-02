@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "129-4, экз, Смирнов Д.Н., Термодинамика, теплопередача и гидравлика",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "129-4, экз, Смирнов Д.Н., Термодинамика, теплопередача и гидравлика",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -54,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "67b5c8215596bf33b3f20c8d452b1a1d42a91689f776cfcded5febba4b8db907",
+  "scheduleHash": "ba0cd0035b29b6babe3a9e240b420ede6a8b786007db2d73101f3ba96b9acefd",
   "schemaVersion": 3,
   "semester": 5
 }

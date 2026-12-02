@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "5 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 28,
+    "examEntries": 25,
     "lessonDays": 0,
-    "scheduleEntries": 28,
+    "scheduleEntries": 25,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "129-7, экз, Монасевич З.Л., Методика обучения русскому языку",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "129-7, экз, Монасевич З.Л., Методика обучения русскому языку",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "129-7, экз, Монасевич З.Л., Методика обучения русскому языку",
-      "time": "19:30",
-      "type": "ExamSession"
-    },
     {
       "date": "03.12.2026",
       "isConsultation": false,
@@ -222,7 +201,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "21e1aa7fec94662d79db268703eec56d810f6103e827b598095a9b83a95e1f43",
+  "scheduleHash": "32392ca58485abb34709a7623dcec2df80748810b8c5d5ccc2ab34c1a36cdb0e",
   "schemaVersion": 3,
   "semester": 9
 }

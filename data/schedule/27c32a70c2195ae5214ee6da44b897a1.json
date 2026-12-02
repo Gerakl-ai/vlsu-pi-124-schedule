@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 24,
+    "examEntries": 21,
     "lessonDays": 0,
-    "scheduleEntries": 24,
+    "scheduleEntries": 21,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "414-2, лб, Шамышева О.Н., Алгоритмы и структуры данных",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "424-2, лб, Кириллова С.Ю., Методы и программные средства вычислений",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "121-3, зач, Сударкина Е.Ю., Русский язык и культура речи",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -194,7 +173,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "7835470bde43fa2c9316a2a2fc94912d3f897050aa878f7c6e338051badf1f38",
+  "scheduleHash": "8ecdf45a04f74f15cdd34d1f0ff9c12bced24905542c86dfa37fd9830d8994c8",
   "schemaVersion": 3,
   "semester": 3
 }

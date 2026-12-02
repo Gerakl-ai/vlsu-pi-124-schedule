@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "101-6, экз, Грачев С.А., Инвестиционный анализ",
-      "time": "19:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "101-6, экз, Мишин А.А., Национальная экономика и межстрановое взаимодействие",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "108-6, экз, Мишин А.А., Национальная экономика и межстрановое взаимодействие",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "02.12.2026",
       "isConsultation": false,
@@ -54,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "1112cc693fda48bf888b406ebafbc5e53f9d226c72d90849295668f0c72230e6",
+  "scheduleHash": "1fc9189567d6d0334a7d5b024c681cb7dbdf67f48f146b649db2f234cdbf3066",
   "schemaVersion": 3,
   "semester": 5
 }

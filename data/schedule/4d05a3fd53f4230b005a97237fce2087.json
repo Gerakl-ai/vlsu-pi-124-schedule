@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 6,
+    "examEntries": 5,
     "lessonDays": 0,
-    "scheduleEntries": 6,
+    "scheduleEntries": 5,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": true,
-      "name": "317-2, консультация, Баженов М.Ю., Управление процессом технического обслуживания и ремонта автомобилей",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "03.12.2026",
       "isConsultation": false,
@@ -68,7 +61,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "9127c12133f88201395e9a5cecc74e8b26028dc1c70c823efe137fd31a79044b",
+  "scheduleHash": "227041979885c7f329d02b41093b393ac1849a164e5802255a5c3c4a1c557fdc",
   "schemaVersion": 3,
   "semester": 7
 }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-01T16:04:26.425Z",
+  "capturedAt": "2026-12-02T15:07:24.170Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,44 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46686711972"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
   },
   "quality": {
-    "examEntries": 26,
+    "examEntries": 22,
     "lessonDays": 0,
-    "scheduleEntries": 26,
+    "scheduleEntries": 22,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "01.12.2026",
-      "isConsultation": false,
-      "name": "214а-3, экз, Селиверстова О.А., Иностранный язык",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "418-2, лб, Данилов В.В., Управление данными",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "418-2, лб, Бородина Е.К., Теория информационных процессов и систем",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "418-2, лб, Бородина Е.К., Теория информационных процессов и систем",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "03.12.2026",
       "isConsultation": false,
@@ -208,7 +180,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "43eaf5517df19585422b0ff1926bfaf30729241f289a10ec35df050c7f8e1adf",
+  "scheduleHash": "9cc070fc4f5f7cfbb874c9c0887db1a88a112ec2946ae0066d189133725bd198",
   "schemaVersion": 3,
   "semester": 3
 }
