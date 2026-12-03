@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T15:07:24.170Z",
+  "capturedAt": "2026-12-03T17:17:38.001Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47160672365"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "03.12.2026",
-      "isConsultation": true,
-      "name": "108-6, консультация, Мишин А.А., Банковские продукты и услуги",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "04.12.2026",
       "isConsultation": false,
@@ -47,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "e43663bd7ebb9a0884b06b8b6748dec5bf1d4a8764f6a4f6a4da73c4cb9fd401",
+  "scheduleHash": "0320638508e503cb6817868d5fbff26baf4e7ade28aae45212c11253d5d1794e",
   "schemaVersion": 3,
   "semester": 7
 }

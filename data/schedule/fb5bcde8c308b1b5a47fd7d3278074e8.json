@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T15:07:24.170Z",
+  "capturedAt": "2026-12-03T17:17:38.001Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47160672365"
   },
   "quality": {
-    "examEntries": 22,
+    "examEntries": 19,
     "lessonDays": 0,
-    "scheduleEntries": 22,
+    "scheduleEntries": 19,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "404а-2, лб, Шамышев А.А., Платформонезависимое программирование",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "418-2, зач.диф., Бородина Е.К., Теория информационных процессов и систем",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "418-2, зач.диф., Бородина Е.К., Теория информационных процессов и систем",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "04.12.2026",
       "isConsultation": false,
@@ -180,7 +159,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "9cc070fc4f5f7cfbb874c9c0887db1a88a112ec2946ae0066d189133725bd198",
+  "scheduleHash": "8e1113f088cf5970fbdff4ace0503ad6145bae7abb46c2e9ad1883d742731efb",
   "schemaVersion": 3,
   "semester": 3
 }

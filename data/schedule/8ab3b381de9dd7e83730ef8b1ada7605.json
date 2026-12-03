@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T15:07:24.170Z",
+  "capturedAt": "2026-12-03T17:17:38.001Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,44 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47160672365"
   },
   "quality": {
-    "examEntries": 23,
+    "examEntries": 19,
     "lessonDays": 0,
-    "scheduleEntries": 23,
+    "scheduleEntries": 19,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "02.12.2026",
-      "isConsultation": false,
-      "name": "213-3, лб, Ланская М.С., Основы информационного дизайна",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "414-2, лб, Шамышев А.А., Платформонезависимое программирование",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "305-УКУ, зач, Кабанова О.В., Правоведение",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "305-УКУ, зач, Кабанова О.В., Правоведение",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "04.12.2026",
       "isConsultation": false,
@@ -187,7 +159,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "b441ebf866c55858d56bd397a96d5e39ab3e13726d4e75f5e3398aa5b9201906",
+  "scheduleHash": "2b3c155bfe48d8ba47f4e957e82ba8938cc5fa017a8832ae982ba413249117bf",
   "schemaVersion": 3,
   "semester": 3
 }

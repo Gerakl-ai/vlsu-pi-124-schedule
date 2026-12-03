@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T15:07:24.170Z",
+  "capturedAt": "2026-12-03T17:17:38.001Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47160672365"
   },
   "quality": {
-    "examEntries": 16,
+    "examEntries": 15,
     "lessonDays": 0,
-    "scheduleEntries": 16,
+    "scheduleEntries": 15,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "03.12.2026",
-      "isConsultation": true,
-      "name": "209-УКУ, консультация, Авдеева А.Д., Семейное право",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "04.12.2026",
       "isConsultation": false,
@@ -138,7 +131,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "33173bd14c93f83314dc21f5d5df037dedae5036ae4a069b564952e10a785e90",
+  "scheduleHash": "88128ba5c53e771d10083aa075b841b4e5f4c1bc2c5ef324ff52bd7f80780669",
   "schemaVersion": 3,
   "semester": 5
 }

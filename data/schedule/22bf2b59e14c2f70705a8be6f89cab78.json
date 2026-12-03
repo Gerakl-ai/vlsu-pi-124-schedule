@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T15:07:24.170Z",
+  "capturedAt": "2026-12-03T17:17:38.001Z",
   "group": {
     "course": "5 курс",
     "forms": [
@@ -15,44 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/46910696467"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47160672365"
   },
   "quality": {
-    "examEntries": 25,
+    "examEntries": 21,
     "lessonDays": 0,
-    "scheduleEntries": 25,
+    "scheduleEntries": 21,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "107а-7, лк, Рузляева Ю.С., Методика преподавания математики в начальных классах",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "129-7, пр, Рузляева Ю.С., Методика преподавания математики в начальных классах",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "107а-7, лк, Монасевич З.Л., Организация проектной и внеурочной деятельности в курсе русского языка в начальных классах",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "03.12.2026",
-      "isConsultation": false,
-      "name": "107а-7, пр, Монасевич З.Л., Организация проектной и внеурочной деятельности в курсе русского языка в начальных классах",
-      "time": "19:30",
-      "type": "ExamSession"
-    },
     {
       "date": "04.12.2026",
       "isConsultation": false,
@@ -201,7 +173,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "32392ca58485abb34709a7623dcec2df80748810b8c5d5ccc2ab34c1a36cdb0e",
+  "scheduleHash": "30f48bc03ee9f6a28141627fe2895bf8462d42d43a926990f3fe8256e2bdbd3a",
   "schemaVersion": 3,
   "semester": 9
 }
