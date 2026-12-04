@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T09:40:46.088Z",
+  "capturedAt": "2026-12-04T20:49:40.204Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47308731112"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47422493604"
   },
   "quality": {
-    "examEntries": 19,
+    "examEntries": 16,
     "lessonDays": 0,
-    "scheduleEntries": 19,
+    "scheduleEntries": 16,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "04.12.2026",
-      "isConsultation": false,
-      "name": "216б-2, лб, Бородина Е.К., Теория информационных процессов и систем",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "04.12.2026",
-      "isConsultation": false,
-      "name": "414-2, зач.диф., Вершинин В.В., Технологии программирования",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "04.12.2026",
-      "isConsultation": false,
-      "name": "414-2, зач.диф., Вершинин В.В., Технологии программирования",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "05.12.2026",
       "isConsultation": false,
@@ -159,7 +138,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "2b3c155bfe48d8ba47f4e957e82ba8938cc5fa017a8832ae982ba413249117bf",
+  "scheduleHash": "780d46c01015852b40992b6eae0974b20949412d2539beaefe06fadf1f58acf4",
   "schemaVersion": 3,
   "semester": 3
 }

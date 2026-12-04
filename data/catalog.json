@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-04T09:40:46.088Z",
-  "groupCount": 968,
+  "capturedAt": "2026-12-04T20:49:40.204Z",
+  "groupCount": 954,
   "instituteCount": 14,
   "institutes": [
     {
@@ -100,16 +100,8 @@
       "shortName": "ВШМТ"
     },
     {
-      "groupCount": 87,
+      "groupCount": 83,
       "groups": [
-        {
-          "course": "5 курс",
-          "forms": [
-            "part-time"
-          ],
-          "name": "ВПЛ-121",
-          "nrec": "50a225b1fa48a69e2c0425d282622c63"
-        },
         {
           "course": "4 курс",
           "forms": [
@@ -205,14 +197,6 @@
           ],
           "name": "ЗИмд-125",
           "nrec": "83cd842acaeef8392325056aab1b3c52"
-        },
-        {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗИмд-126",
-          "nrec": "080534db8705f814cb25c4da119cc5c8"
         },
         {
           "course": "3 курс",
@@ -407,14 +391,6 @@
           "nrec": "80ae992c7a9ef6784340fe1a938a7367"
         },
         {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗРВд-126",
-          "nrec": "a4cfbddaa057cea45a1c5f78e1051841"
-        },
-        {
           "course": "3 курс",
           "forms": [
             "extramural"
@@ -485,14 +461,6 @@
           ],
           "name": "ЗСРуд-126",
           "nrec": "38ba7f2304456103ef94bec28f6278d5"
-        },
-        {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗТЛОд-126",
-          "nrec": "7f962a9b8e5fe0d11216797dfe39295c"
         },
         {
           "course": "1 курс",
@@ -804,7 +772,7 @@
       "shortName": "ГИ"
     },
     {
-      "groupCount": 142,
+      "groupCount": 139,
       "groups": [
         {
           "course": "5 курс",
@@ -1303,14 +1271,6 @@
           "nrec": "a875b3f4b1eb059cca782b63f86af48e"
         },
         {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗСмвд-126",
-          "nrec": "8508207225d23219a667e4c6a13f39c7"
-        },
-        {
           "course": "3 курс",
           "forms": [
             "extramural"
@@ -1341,14 +1301,6 @@
           ],
           "name": "ЗСмгд-224",
           "nrec": "907c4ffb8dfc0f43c66a55151d87e350"
-        },
-        {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗСмгд-226",
-          "nrec": "da71cc2cb2ba4fc5a7eb3a77a85de4dd"
         },
         {
           "course": "3 курс",
@@ -1485,14 +1437,6 @@
           ],
           "name": "ЗСу-120",
           "nrec": "d86a99ec66311b3aff1076b59631f2c7"
-        },
-        {
-          "course": "4 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗСуд-119",
-          "nrec": "9060a8c79f33e1ea929b02a69608d64b"
         },
         {
           "course": "4 курс",
@@ -2340,7 +2284,7 @@
       "shortName": "ЕН"
     },
     {
-      "groupCount": 116,
+      "groupCount": 115,
       "groups": [
         {
           "course": "4 курс",
@@ -2573,14 +2517,6 @@
           ],
           "name": "ЗПИд-126",
           "nrec": "5ee8b124e73f3adcfd7f2306e094549a"
-        },
-        {
-          "course": "4 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗПИуд-122",
-          "nrec": "9ebff683431e93bb6ff1b1b3e445d704"
         },
         {
           "course": "4 курс",
@@ -3276,7 +3212,7 @@
       "shortName": "ИИТЭ"
     },
     {
-      "groupCount": 94,
+      "groupCount": 93,
       "groups": [
         {
           "course": "4 курс",
@@ -3613,14 +3549,6 @@
           ],
           "name": "ЗТСБуд-126",
           "nrec": "b7a45321429e1db4ce100f447fce7309"
-        },
-        {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗТТПд-126",
-          "nrec": "f5a3fad6a7488906b2c04495e0c3ce23"
         },
         {
           "course": "4 курс",
@@ -4036,7 +3964,7 @@
       "shortName": "ИМиАТ"
     },
     {
-      "groupCount": 33,
+      "groupCount": 30,
       "groups": [
         {
           "course": "2 курс",
@@ -4083,14 +4011,6 @@
           "forms": [
             "extramural"
           ],
-          "name": "ЗАФКуд-123",
-          "nrec": "194d0232fb65e66d733c8ad2d028fa5f"
-        },
-        {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
           "name": "ЗАФКуд-126",
           "nrec": "528772b60492bcd830c8ed12ba7af01f"
         },
@@ -4111,14 +4031,6 @@
           "nrec": "5a2b7838e04ccd154d3429093141306d"
         },
         {
-          "course": "1 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗФКу-123",
-          "nrec": "253fc72ef7e2abc0a1feb6019a57c380"
-        },
-        {
           "course": "5 курс",
           "forms": [
             "extramural"
@@ -4133,14 +4045,6 @@
           ],
           "name": "ЗФСд-126",
           "nrec": "42520f0bd2748186d7feaec7edc291e9"
-        },
-        {
-          "course": "4 курс",
-          "forms": [
-            "extramural"
-          ],
-          "name": "ЗФСуд-123",
-          "nrec": "2a76d44e6e3bc57e43ec5bafe3e54415"
         },
         {
           "course": "1 курс",
@@ -4308,7 +4212,7 @@
       "shortName": "ФКСХ"
     },
     {
-      "groupCount": 105,
+      "groupCount": 104,
       "groups": [
         {
           "course": "3 курс",
@@ -4413,14 +4317,6 @@
           ],
           "name": "ВМНу-125",
           "nrec": "5a29f3352f16698eb99f03fcc43021d4"
-        },
-        {
-          "course": "4 курс",
-          "forms": [
-            "part-time"
-          ],
-          "name": "ВМНу-223",
-          "nrec": "2f038fe9553fe39301e0ff4fd4a57f16"
         },
         {
           "course": "3 курс",
@@ -5156,7 +5052,7 @@
       "shortName": "ИЭиТ"
     },
     {
-      "groupCount": 100,
+      "groupCount": 99,
       "groups": [
         {
           "course": "3 курс",
@@ -5693,14 +5589,6 @@
           ],
           "name": "ТМсп-122",
           "nrec": "357dc0e39b55b52116552cd0ec6153fe"
-        },
-        {
-          "course": "4 курс",
-          "forms": [
-            "full-time"
-          ],
-          "name": "ТОсп-122",
-          "nrec": "760469cc619377b6f871e64e259d1fe9"
         },
         {
           "course": "4 курс",
@@ -7863,7 +7751,7 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47308731112"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47422493604"
   },
   "schemaVersion": 3
 }
