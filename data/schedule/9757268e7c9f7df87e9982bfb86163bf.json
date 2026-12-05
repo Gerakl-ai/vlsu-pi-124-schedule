@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-05T02:54:15.943Z",
+  "capturedAt": "2026-12-05T11:56:17.894Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47470212493"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47516987969"
   },
   "quality": {
-    "examEntries": 8,
+    "examEntries": 7,
     "lessonDays": 0,
-    "scheduleEntries": 8,
+    "scheduleEntries": 7,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "05.12.2026",
-      "isConsultation": true,
-      "name": "102-6, консультация, Соболев Я.А., ИТ в ПД",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "07.12.2026",
       "isConsultation": false,
@@ -82,7 +75,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "4ec6996f7f1ea86bb1d357a935061e2ddbfa514c789b5d27a140e1d7946493e1",
+  "scheduleHash": "7961dd472a640b8276ace6dfe57c85520f2f526414a70ceb45ed254a6ee7d27a",
   "schemaVersion": 3,
   "semester": 5
 }

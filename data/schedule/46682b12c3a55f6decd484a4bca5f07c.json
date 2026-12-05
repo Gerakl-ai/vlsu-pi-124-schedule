@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-05T02:54:15.943Z",
+  "capturedAt": "2026-12-05T11:56:17.894Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47470212493"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47516987969"
   },
   "quality": {
-    "examEntries": 6,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 6,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "05.12.2026",
-      "isConsultation": false,
-      "name": "103-УКУ, экз, Дога И.В., Иностранный язык в профессиональной деятельности (англ)",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "05.12.2026",
-      "isConsultation": false,
-      "name": "103-УКУ, экз, Дога И.В., Иностранный язык в профессиональной деятельности (англ)",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "05.12.2026",
-      "isConsultation": false,
-      "name": "103-УКУ, экз, Дога И.В., Иностранный язык в профессиональной деятельности (англ)",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": true,
@@ -68,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "85054ed0cd5a2719d16b13f2685194e6781197a233df00d7567d89e1bce1eeee",
+  "scheduleHash": "3f7c65d20029846f74665b8647abd9247943aa97693507d8c5b8250712722cf3",
   "schemaVersion": 3,
   "semester": 5
 }
