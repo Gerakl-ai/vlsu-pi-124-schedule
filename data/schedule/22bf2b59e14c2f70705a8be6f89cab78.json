@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T20:49:40.204Z",
+  "capturedAt": "2026-12-05T02:54:15.943Z",
   "group": {
     "course": "5 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47422493604"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47470212493"
   },
   "quality": {
-    "examEntries": 17,
+    "examEntries": 15,
     "lessonDays": 0,
-    "scheduleEntries": 17,
+    "scheduleEntries": 15,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "05.12.2026",
-      "isConsultation": false,
-      "name": "236-7, лк, Рузляева Ю.С., Методика преподавания математики в начальных классах",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "05.12.2026",
-      "isConsultation": false,
-      "name": "236-7, пр, Рузляева Ю.С., Методика преподавания математики в начальных классах",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "07.12.2026",
       "isConsultation": false,
@@ -145,7 +131,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "f4263d9131734593b01bc427ecaa4bfc154eefa2fd46211412cd4c739cb005e5",
+  "scheduleHash": "db40dfa15c470d024919f0b09ae8088849496a7730a5e5c6e618ab5938aad360",
   "schemaVersion": 3,
   "semester": 9
 }
