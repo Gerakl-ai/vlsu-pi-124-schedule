@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-07T02:32:23.778Z",
+  "capturedAt": "2026-12-07T13:23:26.955Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,7 +15,7 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47736273325"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47830004005"
   },
   "quality": {
     "examEntries": 0,
@@ -63,7 +63,7 @@
     },
     {
       "n1": "",
-      "n2": "119-3, Васильев Д.Н., Кураторский час",
+      "n2": "120-3, Васильев Д.Н., Кураторский час",
       "n3": "А-3, лк, Колов Д.А., Безопасность жизнедеятельности",
       "n4": "111-3, лб, Старовойтов Е.А., Алгоритмизация и программирование \n109-3, лб, Еропов И.А., Операционные системы",
       "n5": "109-3, лб, Еропов И.А., Операционные системы",
@@ -134,7 +134,7 @@
       "z7": ""
     }
   ],
-  "scheduleHash": "487b6ca54a920b549b5d438ec1ca5d56cb063d67e47ac5211d1ce764aab5e63e",
+  "scheduleHash": "f07a2cadff113852b307c2d03764fed083820974a01804dbbe71da478792f220",
   "schemaVersion": 3,
   "semester": 3
 }
