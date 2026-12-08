@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:23:14.147Z",
+  "capturedAt": "2026-12-08T18:24:04.804Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47986131611"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48129706307"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 4,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 4,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "08.12.2026",
-      "isConsultation": true,
-      "name": "010-1, консультация, Кандрашкина Ю.С., Дорожно-строительные материалы",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "09.12.2026",
       "isConsultation": false,
@@ -61,7 +54,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "5d6d51b97b671345520003d62e062e8f7d690b5f1a5f85f62c6898625c95396f",
+  "scheduleHash": "c1df58f3e32866a05e443fd4271e99f0b3be0d94d7b3c89b7e62ccec0e173f97",
   "schemaVersion": 3,
   "semester": 5
 }

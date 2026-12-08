@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:23:14.147Z",
+  "capturedAt": "2026-12-08T18:24:04.804Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47986131611"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48129706307"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 4,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 4,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "08.12.2026",
-      "isConsultation": true,
-      "name": "128-4, консультация, Ильина Е.А., Организация деятельности государственного пожарного надзора",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "09.12.2026",
       "isConsultation": false,
@@ -61,7 +54,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "ece74f5b7d6eb8ddf87c1dc1c477c4c23d4640440fae2ddfc8cd642fe4256cf0",
+  "scheduleHash": "67878325ba2dfe27afd6b41452756bd4783ca735d401e628504b86e20d48ea92",
   "schemaVersion": 3,
   "semester": 7
 }

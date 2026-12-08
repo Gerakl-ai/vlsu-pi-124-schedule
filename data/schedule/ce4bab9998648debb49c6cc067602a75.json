@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:23:14.147Z",
+  "capturedAt": "2026-12-08T18:24:04.804Z",
   "group": {
     "course": "1 курс",
     "forms": [
@@ -15,7 +15,7 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47986131611"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48129706307"
   },
   "quality": {
     "examEntries": 0,
@@ -81,7 +81,7 @@
     },
     {
       "n1": "107-УКУ, лк, Ошмарин А.А., История России",
-      "n2": "206-УКУ, пр, Филимонова А.И., Теория государства и права",
+      "n2": "201-УКУ, пр, Филимонова А.И., Теория государства и права",
       "n3": "Сметанина И.А., Физическая культура и спорт",
       "n4": "201-УКУ, Абрамов А.Е., Кураторский час",
       "n5": "",
@@ -90,7 +90,7 @@
       "name": "Четверг",
       "type": "Lessons",
       "z1": "107-УКУ, лк, Ошмарин А.А., История России",
-      "z2": "206-УКУ, пр, Филимонова А.И., Теория государства и права",
+      "z2": "201-УКУ, пр, Филимонова А.И., Теория государства и права",
       "z3": "Сметанина И.А., Физическая культура и спорт",
       "z4": "201-УКУ, Абрамов А.Е., Кураторский час",
       "z5": "",
@@ -134,7 +134,7 @@
       "z7": ""
     }
   ],
-  "scheduleHash": "5582391b494564731c93304ed9fdcb80dd0cc58dcbebdd230bf4bc4f08e377dd",
+  "scheduleHash": "31feefac060fe99272fb2ee7a5bac4489bbb6ee1ed2d6ddfe948ae6909abea73",
   "schemaVersion": 3,
   "semester": 1
 }

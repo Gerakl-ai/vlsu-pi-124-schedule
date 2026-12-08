@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:23:14.147Z",
+  "capturedAt": "2026-12-08T18:24:04.804Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47986131611"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48129706307"
   },
   "quality": {
-    "examEntries": 11,
+    "examEntries": 9,
     "lessonDays": 0,
-    "scheduleEntries": 11,
+    "scheduleEntries": 9,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "08.12.2026",
-      "isConsultation": false,
-      "name": "313-3, экз, Ланская М.С., Основы информационного дизайна",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "08.12.2026",
-      "isConsultation": false,
-      "name": "313-3, экз, Ланская М.С., Основы информационного дизайна",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "09.12.2026",
       "isConsultation": false,
@@ -103,7 +89,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "ade36f106baafe8843c58221b719ea6b3cb7bb9ac725c97c81584844392b8a29",
+  "scheduleHash": "eff3a4d7afbd9842508c3ea305b62a21d44b68a49d7ceefcbae3696235d64251",
   "schemaVersion": 3,
   "semester": 3
 }
