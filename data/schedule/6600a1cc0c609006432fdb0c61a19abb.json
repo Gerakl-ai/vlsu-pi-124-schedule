@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-07T13:23:26.955Z",
+  "capturedAt": "2026-12-08T04:23:14.147Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47830004005"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/47986131611"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "07.12.2026",
-      "isConsultation": false,
-      "name": "309-6, экз, Смирнов В.Н., Управление ресурсами проекта",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "07.12.2026",
-      "isConsultation": false,
-      "name": "309-6, экз, Смирнов В.Н., Управление ресурсами проекта",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "10.12.2026",
       "isConsultation": true,
@@ -61,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "cde94c820528a1060c1b052ad444fc6c545122ad437fc8c64e52b5cc56cc5652",
+  "scheduleHash": "91d0343645e6e5fded0ed663d3617027506250280b3431a6208cb72b2e1719a1",
   "schemaVersion": 3,
   "semester": 7
 }
