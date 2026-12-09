@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T18:24:04.804Z",
+  "capturedAt": "2026-12-09T05:44:09.129Z",
   "group": {
     "course": "5 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48129706307"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48238243151"
   },
   "quality": {
-    "examEntries": 9,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 9,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "129-7, экз, Искренкова М.С., Лингвистические основы теории и практики языковой подготовки учителя начальных классов",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "129-7, экз, Искренкова М.С., Лингвистические основы теории и практики языковой подготовки учителя начальных классов",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "129-7, экз, Искренкова М.С., Лингвистические основы теории и практики языковой подготовки учителя начальных классов",
-      "time": "19:30",
-      "type": "ExamSession"
-    },
     {
       "date": "10.12.2026",
       "isConsultation": false,
@@ -89,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "c26c549d8aebde0d88f688ccdefdb2781f849a3f80ffcfdcee18509f67401da8",
+  "scheduleHash": "1d3176ade587bc2617c1d2e0919bbb04c4452e59c2077d5217e5ca320a2e3c0a",
   "schemaVersion": 3,
   "semester": 9
 }
