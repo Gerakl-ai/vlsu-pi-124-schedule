@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T05:44:09.129Z",
+  "capturedAt": "2026-12-09T20:57:05.273Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48238243151"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "128-4, экз, Власов С.А., Пожарная автоматика",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "128-4, экз, Власов С.А., Пожарная автоматика",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "11.12.2026",
       "isConsultation": true,
@@ -47,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "9226ab5a6429eb06290507c494ff73c4b09505fd12aa60f404a54cf69d5f4412",
+  "scheduleHash": "5bd6bf21cd216a68ad71a05e4c228493826d4fe510a1dc4e705a7a87f19fb97e",
   "schemaVersion": 3,
   "semester": 7
 }

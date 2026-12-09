@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T05:44:09.129Z",
+  "capturedAt": "2026-12-09T20:57:05.273Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48238243151"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
   },
   "quality": {
-    "examEntries": 9,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 9,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "109-2, экз, Кочетов Д.В., Информационно-измерительные устройства",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "109-2, экз, Кочетов Д.В., Информационно-измерительные устройства",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "109-2, экз, Кочетов Д.В., Информационно-измерительные устройства",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "10.12.2026",
       "isConsultation": true,
@@ -89,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "19ac01e7f4167e65392986faeb3ab7dee237849fe2340c71c6a6838d143a8688",
+  "scheduleHash": "933abc3014563631d07662a516f505e8ec8794335f1fe197051447e815cdd20d",
   "schemaVersion": 3,
   "semester": 5
 }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T05:44:09.129Z",
+  "capturedAt": "2026-12-09T20:57:05.273Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48238243151"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "09.12.2026",
-      "isConsultation": true,
-      "name": "506-2, консультация, Куликова Е.М., История дизайна",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "10.12.2026",
       "isConsultation": false,
@@ -54,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "7a0d79663d9e7a219a11bb09bc53dd014fb337bc567e450df51740f384544a49",
+  "scheduleHash": "b8cfa9215077f0e2b899edaeaa7bf72352c92db4a616d38ea920e2bee57bdf87",
   "schemaVersion": 3,
   "semester": 7
 }

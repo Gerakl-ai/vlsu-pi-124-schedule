@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T05:44:09.129Z",
+  "capturedAt": "2026-12-09T20:57:05.273Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,44 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48238243151"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
   },
   "quality": {
-    "examEntries": 14,
+    "examEntries": 10,
     "lessonDays": 0,
-    "scheduleEntries": 14,
+    "scheduleEntries": 10,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "213-6, экз, Слинкина О.А., Логистика сервисного обслуживания",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "213-6, экз, Куликова И.Ю., Транспортная логистика",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "213-6, экз, Слинкина О.А., Логистика сервисного обслуживания",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "09.12.2026",
-      "isConsultation": false,
-      "name": "213-6, экз, Куликова И.Ю., Транспортная логистика",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "10.12.2026",
       "isConsultation": true,
@@ -124,7 +96,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "9bdaff4fe02e91cb5821e89b1d76bb2f02fd19a4c0148960b622ac3b14ea773c",
+  "scheduleHash": "a99308732f9e28871c3d33c7d7e243f86bfddf8999412a33b2b5d7517ca7ff1d",
   "schemaVersion": 3,
   "semester": 5
 }
