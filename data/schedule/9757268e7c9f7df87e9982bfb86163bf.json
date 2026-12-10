@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T20:57:05.273Z",
+  "capturedAt": "2026-12-10T09:36:10.638Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48516199457"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "204-6, экз, Моргунова Р.В., Основы управленческого учета",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "204-6, экз, Моргунова Р.В., Основы управленческого учета",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "26.12.2026",
       "isConsultation": true,
@@ -54,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "c8db8b8565aaf12614b445c39a16617e9c950e819a8ccc257b0726c92d8793fc",
+  "scheduleHash": "dfcbfe1cac13163a80a93ff12cd9d44fe6c153b57a6f031bfe41ebcb8ab67da3",
   "schemaVersion": 3,
   "semester": 5
 }

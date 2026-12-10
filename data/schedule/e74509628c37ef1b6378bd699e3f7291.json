@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T20:57:05.273Z",
+  "capturedAt": "2026-12-10T09:36:10.638Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48516199457"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "012-1, экз, Куликова Е.М., История дизайна",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "012-1, экз, Куликова Е.М., История дизайна",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "11.12.2026",
       "isConsultation": true,
@@ -47,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "b8cfa9215077f0e2b899edaeaa7bf72352c92db4a616d38ea920e2bee57bdf87",
+  "scheduleHash": "b2caf84f4e89e028c0ed49e9612013a5d84772ea89f36f322bf7b188df90b9bc",
   "schemaVersion": 3,
   "semester": 7
 }

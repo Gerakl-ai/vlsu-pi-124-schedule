@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T20:57:05.273Z",
+  "capturedAt": "2026-12-10T09:36:10.638Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48516199457"
   },
   "quality": {
-    "examEntries": 10,
+    "examEntries": 8,
     "lessonDays": 0,
-    "scheduleEntries": 10,
+    "scheduleEntries": 8,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "10.12.2026",
-      "isConsultation": true,
-      "name": "213-6, консультация, Изюмова Н.Ю., Экзамен по модулю ПМ.02",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": true,
-      "name": "консультация, Кашицина Е.В., Экзамен по модулю ПМ.02",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "11.12.2026",
       "isConsultation": false,
@@ -96,7 +82,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "a99308732f9e28871c3d33c7d7e243f86bfddf8999412a33b2b5d7517ca7ff1d",
+  "scheduleHash": "5e2bb74ff442dd137dcf978cd782127147c2c5ad09f8f0f0edcfbc3091de5add",
   "schemaVersion": 3,
   "semester": 5
 }

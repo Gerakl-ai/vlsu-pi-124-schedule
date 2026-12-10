@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T20:57:05.273Z",
+  "capturedAt": "2026-12-10T09:36:10.638Z",
   "group": {
     "course": "5 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48403478803"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48516199457"
   },
   "quality": {
-    "examEntries": 6,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 6,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "107а-7, пр, Монасевич З.Л., Организация проектной и внеурочной деятельности в курсе русского языка в начальных классах",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "129-7, лк, Монасевич З.Л., Организация проектной и внеурочной деятельности в курсе русского языка в начальных классах",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "107а-7, пр, Монасевич З.Л., Организация проектной и внеурочной деятельности в курсе русского языка в начальных классах",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "11.12.2026",
       "isConsultation": false,
@@ -68,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "1d3176ade587bc2617c1d2e0919bbb04c4452e59c2077d5217e5ca320a2e3c0a",
+  "scheduleHash": "d851424116717af35a25d7d09f8ab6cc141a7d58a27c678a776edfb051cce483",
   "schemaVersion": 3,
   "semester": 9
 }
