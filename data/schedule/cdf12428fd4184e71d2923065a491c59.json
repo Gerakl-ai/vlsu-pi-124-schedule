@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T05:52:05.231Z",
+  "capturedAt": "2026-12-11T23:29:10.748Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,58 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48723877954"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48898201787"
   },
   "quality": {
-    "examEntries": 8,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 8,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "213-6, Кв экз, Изюмова Н.Ю., Экзамен по модулю ПМ.02",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "213-6, Кв экз, Кашицина Е.В., Экзамен по модулю ПМ.02",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "213-6, Кв экз, Кравцов Д.В., Экзамен по модулю ПМ.02",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "213-6, Кв экз, Изюмова Н.Ю., Экзамен по модулю ПМ.02",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "213-6, Кв экз, Кашицина Е.В., Экзамен по модулю ПМ.02",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "213-6, Кв экз, Кравцов Д.В., Экзамен по модулю ПМ.02",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "26.12.2026",
       "isConsultation": true,
@@ -82,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "3e527559417b0aa0ff2d4609cf8f0ade4f7435013c3cae8f3b556a0c6d7b1602",
+  "scheduleHash": "0ff3d826d249dc3ec6d8cdf00f83ee153bba8fa571cacbae2052da625dc92be8",
   "schemaVersion": 3,
   "semester": 3
 }

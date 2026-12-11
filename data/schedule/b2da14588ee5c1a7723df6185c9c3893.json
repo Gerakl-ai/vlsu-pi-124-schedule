@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T05:52:05.231Z",
+  "capturedAt": "2026-12-11T23:29:10.748Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48723877954"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48898201787"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "109-2, экз, Анисимов П.О., Электрические машины и электроприводы",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "109-2, экз, Анисимов П.О., Электрические машины и электроприводы",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "11.12.2026",
-      "isConsultation": false,
-      "name": "106-2, экз, Анисимов П.О., Электрические машины и электроприводы",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": true,
@@ -61,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "eba560a700c3da4ca5d17c736ca65dbeea3f7dae86dadce1fbc649e0d2bb8e70",
+  "scheduleHash": "a44d35592acda5010893231c7932f9519517705c4524b93855fa3ef2a228aed9",
   "schemaVersion": 3,
   "semester": 5
 }
