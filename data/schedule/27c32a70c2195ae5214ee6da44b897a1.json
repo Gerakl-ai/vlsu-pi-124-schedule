@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-10T09:36:10.638Z",
+  "capturedAt": "2026-12-11T05:52:05.231Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48516199457"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48723877954"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "404а-2, лб, Шамышева О.Н., Теор. основы дискрет. вычисл.",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "422-2, экз, Шамышева О.Н., Алгоритмы и структуры данных",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "10.12.2026",
-      "isConsultation": false,
-      "name": "422-2, экз, Шамышева О.Н., Алгоритмы и структуры данных",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "11.12.2026",
       "isConsultation": false,
@@ -61,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "3b3a53ec9c6cd875c08bd8c0156b932720393114e04783c3239a2b47bf6d2371",
+  "scheduleHash": "282e1864475be4a3d9338703d4c3332d92cd83f0410f21c3bad3d691c1eedcae",
   "schemaVersion": 3,
   "semester": 3
 }

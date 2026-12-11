@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-10T09:36:10.638Z",
+  "capturedAt": "2026-12-11T05:52:05.231Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48516199457"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/48723877954"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "10.12.2026",
-      "isConsultation": true,
-      "name": "308-6, консультация, Ерлыгина Е.Г., Инжиниринг и экспертиза эффективности проектов",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "11.12.2026",
       "isConsultation": false,
@@ -47,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "91d0343645e6e5fded0ed663d3617027506250280b3431a6208cb72b2e1719a1",
+  "scheduleHash": "53ddadcb6ca470cdf78107ae84cdb7adeed790bd7d2603e76c79cc5fb5c8a8a5",
   "schemaVersion": 3,
   "semester": 7
 }
