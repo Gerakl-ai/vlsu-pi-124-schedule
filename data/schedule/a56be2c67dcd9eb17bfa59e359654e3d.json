@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-14T14:03:28.602Z",
+  "capturedAt": "2026-12-15T12:00:00.947Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/49304079040"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/49534909363"
   },
   "quality": {
-    "examEntries": 16,
+    "examEntries": 15,
     "lessonDays": 0,
-    "scheduleEntries": 16,
+    "scheduleEntries": 15,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "14.12.2026",
-      "isConsultation": true,
-      "name": "106-УКУ, консультация, Крайнова Е.Р., Теория частных правоотношений",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "15.12.2026",
       "isConsultation": false,
@@ -138,7 +131,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "9d8256a6d2412a8240f3a81058bb1a7ee5dde418dff90bc8e73f1d2434f97ab5",
+  "scheduleHash": "084adcd891faf892c043b287e4cb1828b6ff79cec73fc3abab65413813fe5164",
   "schemaVersion": 3,
   "semester": 3
 }
