@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-16T05:56:41.163Z",
+  "capturedAt": "2026-12-16T17:13:40.048Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/49730532479"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/49856278252"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "16.12.2026",
-      "isConsultation": true,
-      "name": "311-УКУ, консультация, Климова Ю.Н., Прокурорский надзор",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "17.12.2026",
       "isConsultation": false,
@@ -54,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "9f2ca99d8b9274da704d68cfc92b0e0b7491962d5b0a8bfbb7e12f0704a4772f",
+  "scheduleHash": "9f84e2486cd0c4cee233b183552d72d46b5a5f22ff0dbe8133f06545ea1f79fb",
   "schemaVersion": 3,
   "semester": 7
 }
