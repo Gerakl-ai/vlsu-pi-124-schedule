@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T12:00:00.947Z",
+  "capturedAt": "2026-12-16T05:56:41.163Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/49534909363"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/49730532479"
   },
   "quality": {
-    "examEntries": 8,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 8,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "15.12.2026",
-      "isConsultation": true,
-      "name": "229-2, консультация, Кононов Д.М., Экзамен по модулю ПМ.01",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "15.12.2026",
-      "isConsultation": true,
-      "name": "229-2, консультация, Кузнецова С.В., Экзамен по модулю ПМ.01",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "16.12.2026",
       "isConsultation": false,
@@ -82,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "0339a2628ee97354067ddfe035e14cefa16f6781218cff7502e334e34390ba6f",
+  "scheduleHash": "b66fee932dd628a7cb269b83cd03d49980f1424a1c196c34e09bd2140daade4f",
   "schemaVersion": 3,
   "semester": 5
 }
