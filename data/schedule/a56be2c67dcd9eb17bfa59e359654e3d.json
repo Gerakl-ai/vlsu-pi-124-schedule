@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T09:35:16.440Z",
+  "capturedAt": "2026-12-18T17:42:49.963Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50267554524"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50352360157"
   },
   "quality": {
-    "examEntries": 12,
+    "examEntries": 11,
     "lessonDays": 0,
-    "scheduleEntries": 12,
+    "scheduleEntries": 11,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "18.12.2026",
-      "isConsultation": true,
-      "name": "209-УКУ, консультация, Борисова И.Д., Правовое регулирование национальных интересов России",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "19.12.2026",
       "isConsultation": false,
@@ -110,7 +103,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "fbc3bfaa43d2bb8979f37ed5b81fe654203ba1d3fe595376bc1b854b958107d7",
+  "scheduleHash": "0efad1c7160d412eeba5c7e23b36e2c8e500f86375f08de70e8000abe3e10d70",
   "schemaVersion": 3,
   "semester": 3
 }
