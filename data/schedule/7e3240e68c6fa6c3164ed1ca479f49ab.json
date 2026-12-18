@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T17:42:49.963Z",
+  "capturedAt": "2026-12-18T21:58:41.145Z",
   "group": {
     "course": "1 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50352360157"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50396910247"
   },
   "quality": {
-    "examEntries": 9,
+    "examEntries": 8,
     "lessonDays": 0,
-    "scheduleEntries": 9,
+    "scheduleEntries": 8,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "18.12.2026",
-      "isConsultation": false,
-      "name": "201-УКУ, экз, Борисова И.Д., История политических и правовых учений",
-      "time": "19:30",
-      "type": "ExamSession"
-    },
     {
       "date": "22.12.2026",
       "isConsultation": true,
@@ -89,7 +82,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "5dc9f46de311b0b493037f33487af332897fb1e5816fddc2e3d7373baa4a2986",
+  "scheduleHash": "43622050b9d60d991a50e05e3e784c8b0a8d4d8a89d41c6e117886cf2e84ea2b",
   "schemaVersion": 3,
   "semester": 1
 }
