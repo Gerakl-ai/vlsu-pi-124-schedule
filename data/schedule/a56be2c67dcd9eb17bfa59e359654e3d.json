@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T05:10:56.517Z",
+  "capturedAt": "2026-12-19T12:04:49.895Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50447376547"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50485115430"
   },
   "quality": {
-    "examEntries": 11,
+    "examEntries": 8,
     "lessonDays": 0,
-    "scheduleEntries": 11,
+    "scheduleEntries": 8,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "19.12.2026",
-      "isConsultation": false,
-      "name": "201-УКУ, экз, Борисова И.Д., Правовое регулирование национальных интересов России",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "19.12.2026",
-      "isConsultation": false,
-      "name": "201-УКУ, экз, Борисова И.Д., Правовое регулирование национальных интересов России",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "19.12.2026",
-      "isConsultation": false,
-      "name": "201-УКУ, экз, Борисова И.Д., Правовое регулирование национальных интересов России",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "22.12.2026",
       "isConsultation": true,
@@ -103,7 +82,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "0efad1c7160d412eeba5c7e23b36e2c8e500f86375f08de70e8000abe3e10d70",
+  "scheduleHash": "d2e21b3627598c09bd45e59a653390de1215e3f79a7233e881ca0b3ac2d2e6c3",
   "schemaVersion": 3,
   "semester": 3
 }
