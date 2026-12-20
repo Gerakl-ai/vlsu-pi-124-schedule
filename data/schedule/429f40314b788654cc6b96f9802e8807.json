@@ -1,0 +1,46 @@
+{
+  "capturedAt": "2026-12-20T21:36:26.573Z",
+  "group": {
+    "course": "6 курс",
+    "forms": [
+      "part-time"
+    ],
+    "instituteId": "928b59357e2f04b381282fe605b710da",
+    "instituteName": "Юридический институт",
+    "instituteShortName": "ЮИ",
+    "name": "ВСПД-121",
+    "nrec": "429f40314b788654cc6b96f9802e8807"
+  },
+  "provenance": {
+    "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
+    "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
+    "repository": "Gerakl-ai/vlsu-pi-124-schedule",
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/50683136076"
+  },
+  "quality": {
+    "examEntries": 2,
+    "lessonDays": 0,
+    "scheduleEntries": 2,
+    "valid": true,
+    "warnings": []
+  },
+  "schedule": [
+    {
+      "date": "22.12.2026",
+      "isConsultation": true,
+      "name": "103-УКУ, консультация, Мамедов С.Н., Государственная и муниципальная служба",
+      "time": "15:50",
+      "type": "ExamSession"
+    },
+    {
+      "date": "23.12.2026",
+      "isConsultation": false,
+      "name": "213-УКУ, экз, Мамедов С.Н., Государственная и муниципальная служба",
+      "time": "15:50",
+      "type": "ExamSession"
+    }
+  ],
+  "scheduleHash": "7091736eee1b01e609829d99d5d36df8adb3925065dc0302e499cb00171c6dfc",
+  "schemaVersion": 3,
+  "semester": 11
+}
