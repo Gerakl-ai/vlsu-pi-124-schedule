@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-22T10:12:13.596Z",
+  "capturedAt": "2026-12-22T19:18:55.961Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51030911546"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51147144264"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 4,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 4,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "22.12.2026",
-      "isConsultation": true,
-      "name": "214а-3, консультация, Максимова А.С., Основы А и П",
-      "time": "15:50",
-      "type": "ExamSession"
-    },
     {
       "date": "23.12.2026",
       "isConsultation": false,
@@ -61,7 +54,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "5fc10b9d9177cffb18ce1ba4dec55e65a8409181c6a73c373993a81e4a9afb1e",
+  "scheduleHash": "50659015be6ce04d7dc342128c038566db2561fe8fa71f53c61cd85534a626c3",
   "schemaVersion": 3,
   "semester": 3
 }
