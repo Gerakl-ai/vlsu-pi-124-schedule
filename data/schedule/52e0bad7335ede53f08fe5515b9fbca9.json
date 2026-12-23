@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:58:15.991Z",
+  "capturedAt": "2026-12-23T18:58:57.569Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51413023181"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 4,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 4,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "304-СК1, экз, Косцова Е.В., Лечебная физическая культура и массаж",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": true,
@@ -61,7 +54,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "ab5b35ddb5228838a55ce98ee9e137772862d7afc2b617396f5dba93255dee6f",
+  "scheduleHash": "031301414a8abbc919952453ee85aad110c0745fddd195eac8f9c26e3caae167",
   "schemaVersion": 3,
   "semester": 7
 }

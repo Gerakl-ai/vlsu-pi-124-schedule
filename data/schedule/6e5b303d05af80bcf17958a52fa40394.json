@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:58:15.991Z",
+  "capturedAt": "2026-12-23T18:58:57.569Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51413023181"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": true,
-      "name": "314а-3, консультация, Тонконог Г.П., Математические методы решения профессиональных задач",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "24.12.2026",
       "isConsultation": false,
@@ -54,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "e36f8a4afdaa92d0ec1491734f9f3797bb2a2243424955507cf43c10b84981e6",
+  "scheduleHash": "6366e90269c6703432cb04d3ea10d9e87190fe9d301b1107d3d41aa2e75c7d2b",
   "schemaVersion": 3,
   "semester": 3
 }

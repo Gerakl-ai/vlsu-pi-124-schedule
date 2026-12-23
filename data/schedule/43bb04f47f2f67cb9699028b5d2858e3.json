@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:58:15.991Z",
+  "capturedAt": "2026-12-23T18:58:57.569Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51413023181"
   },
   "quality": {
-    "examEntries": 2,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 2,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "518-3, экз, Андрианов Д.П., Электротехника",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": true,
@@ -40,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "c598a34b8b9f10a9d16d6fee0d4b2c9a288f27c6c670ea61c65b9fe6763ed600",
+  "scheduleHash": "00f4ab0057d72cbcf0be1a23ce244c1677a38e3fbc2fa449de13f3fec77a917c",
   "schemaVersion": 3,
   "semester": 3
 }

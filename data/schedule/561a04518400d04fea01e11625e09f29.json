@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:58:15.991Z",
+  "capturedAt": "2026-12-23T18:58:57.569Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51413023181"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 4,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 4,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "318-3, экз, Толков А.В., Техническая механика",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "24.12.2026",
       "isConsultation": true,
@@ -61,7 +54,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "55fe041529bd4a1a4df1490d572aa8f54e9d6c6599bbd048c1dede776b4ed22e",
+  "scheduleHash": "6d683e15ba70e0c11de0029f45ee51ab6444e2d13fc592a73524151e9d1307d3",
   "schemaVersion": 3,
   "semester": 3
 }
