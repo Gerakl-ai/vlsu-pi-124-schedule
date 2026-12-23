@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T01:23:45.687Z",
+  "capturedAt": "2026-12-23T09:58:15.991Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51217887805"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "530б-3, экз, Тонконог Г.П., Дискретная математика с элементами математической логики",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "530б-3, экз, Тонконог Г.П., Дискретная математика с элементами математической логики",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "23.12.2026",
       "isConsultation": false,
@@ -54,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "ab77849af027c31ee6554e5d023a88a2f575337fd87124de8cfa6ce7c390bd35",
+  "scheduleHash": "9d21fa2274090b702138e8531e311af274c23cf717e1f47da1625800bcf80278",
   "schemaVersion": 3,
   "semester": 3
 }

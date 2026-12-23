@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T01:23:45.687Z",
+  "capturedAt": "2026-12-23T09:58:15.991Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51217887805"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
   },
   "quality": {
-    "examEntries": 8,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 8,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "310-6, экз, Милойчикова А.В., Экономика организации",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "310-6, экз, Милойчикова А.В., Экономика организации",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "23.12.2026",
       "isConsultation": false,
@@ -82,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "3e3cf4ee4f1c643bfa7b29f50f8fabb148e50a352ba83cfed895ddd44e631e24",
+  "scheduleHash": "b59bda6865cd43a78c68d0951e7956941c5614c6ffcd7dc63ecf062fc49912b7",
   "schemaVersion": 3,
   "semester": 3
 }

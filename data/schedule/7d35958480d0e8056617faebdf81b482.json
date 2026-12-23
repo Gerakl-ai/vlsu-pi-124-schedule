@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T01:23:45.687Z",
+  "capturedAt": "2026-12-23T09:58:15.991Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51217887805"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
   },
   "quality": {
-    "examEntries": 7,
+    "examEntries": 5,
     "lessonDays": 0,
-    "scheduleEntries": 7,
+    "scheduleEntries": 5,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "410-3, экз, Самсонова А.М., Информатика и вычислительная техника",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "410-3, экз, Самсонова А.М., Информатика и вычислительная техника",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "23.12.2026",
       "isConsultation": false,
@@ -75,7 +61,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "7c5a8e7bea484b0af5411893e06cc29c3f0a6431265fdabfda09ca688f4fd083",
+  "scheduleHash": "5b0d502f7e986e3e612d7cafaf9fbc7b14147772c60d8bc1d3152da847da8bd3",
   "schemaVersion": 3,
   "semester": 3
 }

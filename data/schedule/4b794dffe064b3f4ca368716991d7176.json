@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T01:23:45.687Z",
+  "capturedAt": "2026-12-23T09:58:15.991Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51217887805"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51303621749"
   },
   "quality": {
-    "examEntries": 11,
+    "examEntries": 9,
     "lessonDays": 0,
-    "scheduleEntries": 11,
+    "scheduleEntries": 9,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "205в-3, экз, Корнюшин М.Н., Информационные системы автоматизации бизнес-процессов",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "23.12.2026",
-      "isConsultation": false,
-      "name": "205в-3, экз, Корнюшин М.Н., Информационные системы автоматизации бизнес-процессов",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "23.12.2026",
       "isConsultation": false,
@@ -103,7 +89,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "51b84ed5ac46b9d73b97f87e7469e6d7158bc4b7d5d38b1ab791b839ea3254c9",
+  "scheduleHash": "b4903d5a0301ee88479222ef858f9880863f8a4ccc01100f7e4586fdb2ed3b82",
   "schemaVersion": 3,
   "semester": 7
 }
