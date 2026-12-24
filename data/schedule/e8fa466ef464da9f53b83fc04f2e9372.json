@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T10:21:32.692Z",
+  "capturedAt": "2026-12-24T18:43:55.591Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51564543084"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51646264205"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 4,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 4,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "24.12.2026",
-      "isConsultation": true,
-      "name": "301-УКУ, консультация, Филимонова А.И., Теория государства и права",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": false,
@@ -61,7 +54,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "cdbe9d7b248c302f0f1f06a67c1db6ce24b3665f2e36ff62962130d0ca91183f",
+  "scheduleHash": "7eaa75bf4808f1f09c48784123c2e85c3d0d14914f5df7daabf5b1f22603a5ed",
   "schemaVersion": 3,
   "semester": 3
 }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T10:21:32.692Z",
+  "capturedAt": "2026-12-24T18:43:55.591Z",
   "group": {
     "course": "1 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51564543084"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51646264205"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "24.12.2026",
-      "isConsultation": false,
-      "name": "213-6, экз, Изюмова Н.Ю., Основы логистической деятельности",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "24.12.2026",
-      "isConsultation": false,
-      "name": "213-6, экз, Изюмова Н.Ю., Основы логистической деятельности",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": true,
@@ -47,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "722e053f22104bca0f2fc77e1c0164929a470396ef45f4eb773b9ac32e569567",
+  "scheduleHash": "08282d03c344002cda0efc52606c085c91db3f17101d55c5031b647b47604f0e",
   "schemaVersion": 3,
   "semester": 1
 }

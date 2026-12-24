@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T10:21:32.692Z",
+  "capturedAt": "2026-12-24T18:43:55.591Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51564543084"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51646264205"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "24.12.2026",
-      "isConsultation": true,
-      "name": "331-3, консультация, Никитина В.К., Русский язык и культура профессиональной коммуникации педагога",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": false,
@@ -47,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "854a8ba0a35b22fc89bc8c2d24bdfa08c5351c5b583df8140af2c7ff7b7f6f7e",
+  "scheduleHash": "9f279c8db74b3069fe7e40f7f842e17caf364dc0299f0491f0b32283bab8daec",
   "schemaVersion": 3,
   "semester": 3
 }
