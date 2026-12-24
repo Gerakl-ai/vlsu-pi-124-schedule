@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T01:28:20.169Z",
+  "capturedAt": "2026-12-24T10:21:32.692Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51482640344"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51564543084"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "24.12.2026",
-      "isConsultation": false,
-      "name": "205в-3, экз, Максимова А.С., Основы проектирования баз данных",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "24.12.2026",
-      "isConsultation": false,
-      "name": "205в-3, экз, Максимова А.С., Основы проектирования баз данных",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "24.12.2026",
       "isConsultation": false,
@@ -54,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "23c6d6cb77142058512bd15c8141fa87300e12dfe657ef99cba5a13088546f40",
+  "scheduleHash": "f22916c1170fd1e1541aa2602ee7e49ffcea74f606f8ba576731fff32f35c2b5",
   "schemaVersion": 3,
   "semester": 5
 }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T01:28:20.169Z",
+  "capturedAt": "2026-12-24T10:21:32.692Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51482640344"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51564543084"
   },
   "quality": {
-    "examEntries": 5,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 5,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "24.12.2026",
-      "isConsultation": false,
-      "name": "205-6, экз, Глуховская И.А., Теоретические основы товароведения",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "24.12.2026",
-      "isConsultation": false,
-      "name": "205-6, экз, Глуховская И.А., Теоретические основы товароведения",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "24.12.2026",
       "isConsultation": false,
@@ -61,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "691b3e5c2f9670809025a429969b5e4f39fb56698aa58a1d909a271677f8a038",
+  "scheduleHash": "6677746a751368b686450e8a951186d909a096220c3b4f74927a8f598664505e",
   "schemaVersion": 3,
   "semester": 3
 }
