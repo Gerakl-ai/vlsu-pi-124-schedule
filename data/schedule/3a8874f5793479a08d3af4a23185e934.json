@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-25T10:30:13.054Z",
+  "capturedAt": "2026-12-25T18:42:47.638Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51770733408"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51831002569"
   },
   "quality": {
-    "examEntries": 12,
+    "examEntries": 9,
     "lessonDays": 0,
-    "scheduleEntries": 12,
+    "scheduleEntries": 9,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "25.12.2026",
-      "isConsultation": true,
-      "name": "101-УКУ, консультация, Асадов Р.Б., Экзамен по модулю ПМ.01",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "25.12.2026",
-      "isConsultation": true,
-      "name": "101-УКУ, консультация, Рузина С.В., Экзамен по модулю ПМ.01",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
-    {
-      "date": "25.12.2026",
-      "isConsultation": true,
-      "name": "101-УКУ, консультация, Удалов М.И., Экзамен по модулю ПМ.01",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "26.12.2026",
       "isConsultation": false,
@@ -110,7 +89,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "8280d1067ee0d2ae617284f84ebc82afc5a099a57aa8371059c68eadc1dfeb4f",
+  "scheduleHash": "4ef492b8846f940b5bad1dcf1e4cbce06ae08abf2a29daad3a52eba227bdb9cd",
   "schemaVersion": 3,
   "semester": 5
 }

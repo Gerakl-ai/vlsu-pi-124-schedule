@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-25T10:30:13.054Z",
+  "capturedAt": "2026-12-25T18:42:47.638Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51770733408"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51831002569"
   },
   "quality": {
-    "examEntries": 8,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 8,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "25.12.2026",
-      "isConsultation": true,
-      "name": "214-6, консультация, Гужова Л.Г., Квалификационный экзамен",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
-    {
-      "date": "25.12.2026",
-      "isConsultation": true,
-      "name": "214-6, консультация, Казурова О.А., Квалификационный экзамен",
-      "time": "17:40",
-      "type": "ExamSession"
-    },
     {
       "date": "26.12.2026",
       "isConsultation": false,
@@ -82,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "af21d39d28695571edbc60f3010f7987bd20dcdb540bd6691bb2ac9570361d25",
+  "scheduleHash": "bd6ce0a9bb0ae29509cf6786be607b903e95de6bbc075c971d2f6079d5a7a625",
   "schemaVersion": 3,
   "semester": 5
 }

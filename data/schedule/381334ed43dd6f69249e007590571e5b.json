@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-25T10:30:13.054Z",
+  "capturedAt": "2026-12-25T18:42:47.638Z",
   "group": {
     "course": "1 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51770733408"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51831002569"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "25.12.2026",
-      "isConsultation": false,
-      "name": "214а-3, экз, Метина В.Р., Основы бережливого производства",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
-    {
-      "date": "25.12.2026",
-      "isConsultation": false,
-      "name": "214а-3, экз, Метина В.Р., Основы бережливого производства",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "26.12.2026",
       "isConsultation": true,
@@ -47,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "4a3dde627c34c3f8420667a3f2303f7b8e278ce562ff4ed70ebe17b7dfa1029f",
+  "scheduleHash": "f1ab0d129444946ef49b721c2bcb9c1c21d9df7e35a456707bf7998489fd4414",
   "schemaVersion": 3,
   "semester": 1
 }
