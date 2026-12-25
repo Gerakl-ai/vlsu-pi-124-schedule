@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-25T01:19:33.360Z",
+  "capturedAt": "2026-12-25T10:30:13.054Z",
   "group": {
     "course": "2 курс",
     "forms": [
@@ -15,30 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51700706943"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51770733408"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "25.12.2026",
-      "isConsultation": false,
-      "name": "105-УКУ, экз, Гапонов А.А., Административное право",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
-    {
-      "date": "25.12.2026",
-      "isConsultation": false,
-      "name": "105-УКУ, экз, Гапонов А.А., Административное право",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "25.12.2026",
       "isConsultation": false,
@@ -54,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "47017151e508f9d1e0504d05f7b3430847fcbe80ed3b6377f08ec2dc8e233224",
+  "scheduleHash": "18f7defedca44c2a6fa17c08a0e031ba612a1c56dc3da8661a3e5a2caae1b74c",
   "schemaVersion": 3,
   "semester": 3
 }
