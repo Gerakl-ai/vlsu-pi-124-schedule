@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T01:10:23.168Z",
+  "capturedAt": "2026-12-26T09:57:16.861Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,37 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51875563003"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/51931302159"
   },
   "quality": {
-    "examEntries": 9,
+    "examEntries": 6,
     "lessonDays": 0,
-    "scheduleEntries": 9,
+    "scheduleEntries": 6,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "26.12.2026",
-      "isConsultation": false,
-      "name": "02а-1, Кв экз, Вихрев А.В., Экзамен по модулю ПМ.04",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "26.12.2026",
-      "isConsultation": false,
-      "name": "02а-1, Кв экз, Кандрашкина Ю.С., Экзамен по модулю ПМ.04",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
-    {
-      "date": "26.12.2026",
-      "isConsultation": false,
-      "name": "02а-1, Кв экз, Королева Л.А., Экзамен по модулю ПМ.04",
-      "time": "10:20",
-      "type": "ExamSession"
-    },
     {
       "date": "26.12.2026",
       "isConsultation": false,
@@ -89,7 +68,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "3bb2abac73b101d078a1d54ae7d002cd6f4ee73205661919052dbf17bb1d5efe",
+  "scheduleHash": "6b5ea2508179e50b68b5672d876e2db7baef8be191de8aa0edd563d67874fc61",
   "schemaVersion": 3,
   "semester": 7
 }
