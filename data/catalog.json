@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-29T07:05:36.048Z",
-  "groupCount": 955,
+  "capturedAt": "2026-12-29T17:15:24.905Z",
+  "groupCount": 956,
   "instituteCount": 14,
   "institutes": [
     {
@@ -2292,7 +2292,7 @@
       "shortName": "ЕН"
     },
     {
-      "groupCount": 115,
+      "groupCount": 116,
       "groups": [
         {
           "course": "4 курс",
@@ -2373,6 +2373,14 @@
           ],
           "name": "ВТ-225",
           "nrec": "a03639ed403fc42f34742dcfe0613c35"
+        },
+        {
+          "course": "1 курс",
+          "forms": [
+            "full-time"
+          ],
+          "name": "ВТи-226",
+          "nrec": "aa31d1938e3e73896e76e5595d0f9281"
         },
         {
           "course": "2 курс",
@@ -7759,7 +7767,7 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52469747124"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52572574439"
   },
   "schemaVersion": 3
 }

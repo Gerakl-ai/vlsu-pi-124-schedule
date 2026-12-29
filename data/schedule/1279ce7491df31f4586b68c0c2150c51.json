@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T07:05:36.048Z",
+  "capturedAt": "2026-12-29T17:15:24.905Z",
   "group": {
     "course": "1 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52469747124"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52572574439"
   },
   "quality": {
-    "examEntries": 4,
+    "examEntries": 3,
     "lessonDays": 0,
-    "scheduleEntries": 4,
+    "scheduleEntries": 3,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "29.12.2026",
-      "isConsultation": true,
-      "name": "318-3, консультация, Алиева А.Т., Русский язык",
-      "time": "14:00",
-      "type": "ExamSession"
-    },
     {
       "date": "30.12.2026",
       "isConsultation": false,
@@ -54,7 +47,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "dab6a4f28f8de64a6b8693a5b565fdb59cfcbcb021ac5798d194692972386c45",
+  "scheduleHash": "cd42f0b686ca05174caa00e7d8b4e4c63a9d630f5bea6f1d483a7904f58b0e41",
   "schemaVersion": 3,
   "semester": 1
 }

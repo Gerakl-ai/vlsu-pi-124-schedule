@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T07:05:36.048Z",
+  "capturedAt": "2026-12-29T17:15:24.905Z",
   "group": {
     "course": "1 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52469747124"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52572574439"
   },
   "quality": {
-    "examEntries": 2,
+    "examEntries": 1,
     "lessonDays": 0,
-    "scheduleEntries": 2,
+    "scheduleEntries": 1,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "29.12.2026",
-      "isConsultation": true,
-      "name": "306-3, консультация, Ганусевич Е.А., Русский язык",
-      "time": "12:10",
-      "type": "ExamSession"
-    },
     {
       "date": "30.12.2026",
       "isConsultation": false,
@@ -40,7 +33,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "dea175841ee5ff188941fed7d28a039693a2aed49bd2c8fc6ba2d70855e3bed2",
+  "scheduleHash": "b9b636b16a0305eef93f6c0c9c479ec0d4cb3e532028970276a3b9f17cb706ba",
   "schemaVersion": 3,
   "semester": 1
 }
