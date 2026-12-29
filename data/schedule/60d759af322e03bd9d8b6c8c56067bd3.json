@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T22:27:17.183Z",
+  "capturedAt": "2026-12-29T07:05:36.048Z",
   "group": {
     "course": "3 курс",
     "forms": [
@@ -15,7 +15,7 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52399008144"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52469747124"
   },
   "quality": {
     "examEntries": 0,
@@ -53,7 +53,7 @@
       "n7": "",
       "name": "Вторник",
       "type": "Lessons",
-      "z1": "пр, Жарков Н.В., Резание материалов и режущий инструмент",
+      "z1": "229-2, пр, Жарков Н.В., Резание материалов и режущий инструмент",
       "z2": "227-2, пр, Глазков А.М., Системы конечно-элементного анализа (CAE-системы)",
       "z3": "",
       "z4": "",
@@ -134,7 +134,7 @@
       "z7": ""
     }
   ],
-  "scheduleHash": "0f67dfbc0439f1eb188b61e115ab94e4404b1b6f08b75ea71bb5dded9748331e",
+  "scheduleHash": "2d3d0b32a7f8a57ab514ff05aeac6f840045544d76be359a4fcf673103546447",
   "schemaVersion": 3,
   "semester": 5
 }

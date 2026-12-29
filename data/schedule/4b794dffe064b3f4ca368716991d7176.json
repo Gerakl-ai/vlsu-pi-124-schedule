@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T22:27:17.183Z",
+  "capturedAt": "2026-12-29T07:05:36.048Z",
   "group": {
     "course": "4 курс",
     "forms": [
@@ -15,23 +15,16 @@
     "commit": "fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "commitUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/commit/fb6148ed5ce1d655ca83ef43a48a63b8d3b81eb9",
     "repository": "Gerakl-ai/vlsu-pi-124-schedule",
-    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52399008144"
+    "runUrl": "https://github.com/Gerakl-ai/vlsu-pi-124-schedule/actions/runs/52469747124"
   },
   "quality": {
-    "examEntries": 3,
+    "examEntries": 2,
     "lessonDays": 0,
-    "scheduleEntries": 3,
+    "scheduleEntries": 2,
     "valid": true,
     "warnings": []
   },
   "schedule": [
-    {
-      "date": "29.12.2026",
-      "isConsultation": false,
-      "name": "227-3, экз, Гуськов Н.О., Платформонезависимое программирование",
-      "time": "08:30",
-      "type": "ExamSession"
-    },
     {
       "date": "29.12.2026",
       "isConsultation": false,
@@ -47,7 +40,7 @@
       "type": "ExamSession"
     }
   ],
-  "scheduleHash": "b08658e91267293c131b860cc22d8f90a307d517a87b37c2259abddc3c566638",
+  "scheduleHash": "f63bcedc19a620b630c174cb93a54860b02a10a5c28df0fa3c9af44e6fb142ef",
   "schemaVersion": 3,
   "semester": 7
 }
